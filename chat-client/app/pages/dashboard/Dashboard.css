@@ -1,0 +1,91 @@
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background-color: #f0f2f5;
+  overflow: hidden;
+}
+
+.users-panel {
+  width: 380px;
+  min-width: 280px;
+  background-color: #ded3d3;
+  border-right: 1px solid #e0e0e0;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+.chat-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+.chat-message {
+  max-width: 60%;
+  padding: 8px 12px;
+  margin: 6px 0;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.chat-message.sent {
+  background-color: #1976d2;
+  color: white;
+  margin-left: auto;
+}
+
+.chat-message.received {
+  background-color: #e5e5ea;
+  color: black;
+  margin-right: auto;
+}
+
+.chat-input-container {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  gap: 10px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.chat-input {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.user-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  margin-bottom: 8px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.user-card:hover {
+  background-color: #f5f7fa;
+}
+
+.user-card.selected {
+  background-color: #e7f0ff;
+}
+
+.user-card span {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
